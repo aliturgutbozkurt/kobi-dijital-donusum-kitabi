@@ -1,0 +1,83 @@
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{turkish}
+
+\setmainfont{Georgia}
+\setsansfont{Helvetica Neue}
+\setmonofont[Scale=0.84]{Menlo}
+
+\usepackage{geometry}
+\geometry{a4paper, top=2.4cm, bottom=2.4cm, left=2.3cm, right=2.3cm}
+
+\usepackage{xcolor}
+\definecolor{PrimaryNavy}{HTML}{122B4A}
+\definecolor{AccentBlue}{HTML}{1E5AA8}
+\definecolor{MutedSlate}{HTML}{4A5568}
+\definecolor{LightBg}{HTML}{F4F7FA}
+\definecolor{BorderGray}{HTML}{CBD5E0}
+
+\usepackage{titlesec}
+\titleformat{\section}[display]
+  {\normalfont\sffamily\bfseries\color{PrimaryNavy}}
+  {\Large\color{AccentBlue}BÖLÜM}
+  {4pt}
+  {\Huge}
+  [\vspace{4pt}\color{AccentBlue}\titlerule]
+
+\titleformat{\subsection}
+  {\normalfont\sffamily\Large\bfseries\color{PrimaryNavy}}
+  {\thesubsection}{0.6em}{}
+
+\titleformat{\subsubsection}
+  {\normalfont\sffamily\large\bfseries\color{AccentBlue}}
+  {\thesubsubsection}{0.5em}{}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{MutedSlate} KOBİ Dijital Dönüşüm Yol Haritası}
+\fancyhead[R]{\sffamily\footnotesize\color{MutedSlate} \nouppercase{\leftmark}}
+\fancyfoot[C]{\sffamily\small\color{PrimaryNavy} — \thepage\ —}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\let\oldquote\quote
+\let\endoldquote\endquote
+\renewenvironment{quote}{
+  \begin{tcolorbox}[
+    breakable,
+    enhanced,
+    colback=LightBg,
+    colframe=AccentBlue,
+    boxrule=0pt,
+    leftrule=3pt,
+    arc=0pt,
+    left=10pt,
+    right=10pt,
+    top=6pt,
+    bottom=6pt,
+    fontupper=\sffamily\small\color{PrimaryNavy}
+  ]
+}{
+  \end{tcolorbox}
+}
+
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{setspace}
+\setstretch{1.18}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=PrimaryNavy,
+  urlcolor=AccentBlue,
+  pdftitle={KOBİ ve Orta Ölçekli İşletmeler İçin Dijital Dönüşüm, ERP ve Yapay Zeka Otomasyonu},
+  pdfauthor={8 Kişilik Kurumsal Mühendislik Ekibi}
+}
